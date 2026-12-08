@@ -46,6 +46,8 @@ def run_deletion(
             action="delete",
             engagement_id=engagement.engagement_id,
             file_id=file.file_id,
+            rule_source=rule_for(engagement).source,
+            firm=engagement.firm,
         )
         count += 1
     return count

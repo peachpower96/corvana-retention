@@ -25,6 +25,7 @@ def test_us_run_deletion_deletes_and_counts(by_id: dict[str, Engagement]) -> Non
     count = us_deletion.run_deletion([by_id["ENG-US-1001"]], date(2025, 1, 1), sink, deleted.append)
     assert count == 2
     assert [f.file_id for f in deleted] == ["F-1001-01", "F-1001-02"]
+    assert all('rule_source="PCAOB AS 1215" firm="Corvana US LLP"' in line for line in sink)
 
 
 def test_ca_private_deletion_due_is_five_years(by_id: dict[str, Engagement]) -> None:
