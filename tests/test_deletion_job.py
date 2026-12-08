@@ -2,7 +2,7 @@ from datetime import date
 
 from platforms.ca.retention import deletion_job as ca_deletion
 from platforms.us.retention import deletion_job as us_deletion
-from retention.models import Engagement, EngagementFile
+from retention.models import Engagement, EngagementFile, Listing
 
 
 def test_us_deletion_due_is_seven_years_after_close(by_id: dict[str, Engagement]) -> None:
@@ -29,3 +29,17 @@ def test_us_run_deletion_deletes_and_counts(by_id: dict[str, Engagement]) -> Non
 
 def test_ca_private_deletion_due_is_five_years(by_id: dict[str, Engagement]) -> None:
     assert ca_deletion.deletion_due(by_id["ENG-CA-2003"]) == date(2022, 12, 31)
+
+
+def test_us_engagement_without_close_date_is_skipped(by_id: dict[str, Engagement]) -> None:
+    open_engagement = Engagement(
+        engagement_id="ENG-US-1999",
+        client="Open Engagement Co",
+        listing=Listing.US_LISTED,
+        firm="Corvana US LLP",
+        audit_country="US",
+        files=[EngagementFile("F-1999-01", "workpapers/plan.docx")],
+    )
+    assert us_deletion.deletion_due(open_engagement) is None
+    due = us_deletion.files_to_delete([open_engagement, by_id["ENG-US-1001"]], date(2025, 1, 1))
+    assert [f.file_id for _, f in due] == ["F-1001-01", "F-1001-02"]

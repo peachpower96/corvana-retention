@@ -11,9 +11,10 @@ from retention.models import Engagement, EngagementFile
 from retention.rules import rule_for
 
 
-def deletion_due(engagement: Engagement) -> date:
+def deletion_due(engagement: Engagement) -> date | None:
+    """Return the deletion date, or None for engagements without a close date (kept)."""
     if engagement.close_date is None:
-        raise ValueError(f"{engagement.engagement_id} has no close date")
+        return None
     rule = rule_for(engagement)
     return add_years(engagement.close_date, rule.keep_yrs)
 
@@ -23,7 +24,8 @@ def files_to_delete(
 ) -> list[tuple[Engagement, EngagementFile]]:
     due: list[tuple[Engagement, EngagementFile]] = []
     for engagement in engagements:
-        if deletion_due(engagement) <= today:
+        due_on = deletion_due(engagement)
+        if due_on is not None and due_on <= today:
             due.extend((engagement, file) for file in engagement.files)
     return due
 
