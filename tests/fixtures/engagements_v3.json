@@ -1,0 +1,101 @@
+{
+  "schema_version": 3,
+  "synthetic": true,
+  "engagements": [
+    {
+      "engagement_id": "ENG-US-1001",
+      "client": "Northwind Robotics Inc.",
+      "listing": "us_listed",
+      "firm": "Corvana US LLP",
+      "audit_country": "US",
+      "close_date": "2016-03-31",
+      "files": [
+        {"file_id": "F-1001-01", "path": "workpapers/revenue.xlsx", "size_bytes": 48211},
+        {"file_id": "F-1001-02", "path": "workpapers/inventory.pdf", "size_bytes": 120934}
+      ]
+    },
+    {
+      "engagement_id": "ENG-US-1002",
+      "client": "Bluepine Logistics Corp.",
+      "listing": "us_listed",
+      "firm": "Corvana US LLP",
+      "audit_country": "US",
+      "close_date": "2021-12-31",
+      "files": [
+        {"file_id": "F-1002-01", "path": "workpapers/leases.xlsx", "size_bytes": 33010}
+      ]
+    },
+    {
+      "engagement_id": "ENG-US-1003",
+      "client": "Harbor & Finch LLC",
+      "listing": "private",
+      "firm": "Corvana US LLP",
+      "audit_country": "US",
+      "close_date": "2018-06-30",
+      "files": [
+        {"file_id": "F-1003-01", "path": "workpapers/tax.pdf", "size_bytes": 9120}
+      ]
+    },
+    {
+      "engagement_id": "ENG-CA-2001",
+      "client": "Maple Ridge Mining Ltd.",
+      "listing": "ca_listed",
+      "firm": "Corvana Canada LLP",
+      "audit_country": "CA",
+      "province": "ON",
+      "close_date": "2019-03-31",
+      "files": [
+        {"file_id": "F-2001-01", "path": "workpapers/reserves.xlsx", "size_bytes": 77120}
+      ]
+    },
+    {
+      "engagement_id": "ENG-CA-2002",
+      "client": "Laurentide Foods Inc.",
+      "listing": "ca_listed",
+      "firm": "Corvana Canada LLP",
+      "audit_country": "CA",
+      "province": "QC",
+      "close_date": "2022-09-30",
+      "files": [
+        {"file_id": "F-2002-01", "path": "workpapers/sales.xlsx", "size_bytes": 51200},
+        {"file_id": "F-2002-02", "path": "workpapers/payroll.pdf", "size_bytes": 20480}
+      ]
+    },
+    {
+      "engagement_id": "ENG-CA-2003",
+      "client": "Prairie Seed Co-op",
+      "listing": "private",
+      "firm": "Corvana Canada LLP",
+      "audit_country": "CA",
+      "province": "SK",
+      "close_date": "2017-12-31",
+      "files": [
+        {"file_id": "F-2003-01", "path": "workpapers/grants.pdf", "size_bytes": 14336}
+      ]
+    },
+    {
+      "engagement_id": "ENG-CA-2004",
+      "client": "Cascadia Power Holdings Inc.",
+      "listing": "us_listed",
+      "firm": "Corvana Canada LLP",
+      "audit_country": "CA",
+      "province": "BC",
+      "close_date": "2018-12-31",
+      "files": [
+        {"file_id": "F-2004-01", "path": "workpapers/hedging.xlsx", "size_bytes": 64000}
+      ]
+    },
+    {
+      "engagement_id": "ENG-CA-2005",
+      "client": "Fundy Tidal Energy Ltd.",
+      "listing": "ca_listed",
+      "firm": "Corvana Canada LLP",
+      "audit_country": "CA",
+      "province": "NS",
+      "close_date": null,
+      "files": [
+        {"file_id": "F-2005-01", "path": "workpapers/planning.docx", "size_bytes": 8100}
+      ]
+    }
+  ]
+}

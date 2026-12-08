@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+web/dist/
+data/*.db
+data/*.db-journal
+.factory/settings.local.json
+triage/out/runs/

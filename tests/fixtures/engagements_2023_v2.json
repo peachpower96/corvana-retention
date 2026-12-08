@@ -1,0 +1,10 @@
+{
+  "schema_version": 2,
+  "synthetic": true,
+  "note": "2023 engagement samples from before schema v3 (no audit_country, keep_yrs stored per record).",
+  "engagements": [
+    {"engagement_id": "ENG-2023-001", "client": "Old Mill Paper Co.", "listing": "private", "firm": "Corvana US LLP", "keep_yrs": 5, "close": "12/31/2016"},
+    {"engagement_id": "ENG-2023-002", "client": "Lakeshore Transit Inc.", "listing": "ca_listed", "firm": "Corvana Canada LLP", "keep_yrs": 5, "close": "31/03/2017"},
+    {"engagement_id": "ENG-2023-003", "client": "Granite Peak Bank", "listing": "us_listed", "firm": "Corvana US LLP", "keep_yrs": 7, "close": "06/30/2015"}
+  ]
+}
