@@ -44,6 +44,7 @@ def test_us_run_purge_deletes_rows_and_logs(conn: sqlite3.Connection) -> None:
     remaining = {row[0] for row in conn.execute("SELECT file_id FROM files")}
     assert remaining == {"F-new", "F-none"}
     assert len(sink) == 1
+    assert sink[0].endswith('rule_source="PCAOB AS 1215" firm="Corvana US LLP"')
 
 
 def test_ca_purge_skips_unknown_engagement(conn: sqlite3.Connection) -> None:
